@@ -327,7 +327,7 @@ function gameLoop() {
     ctx.fillRect(0, 0, SCREEN_WIDTH, SCREEN_HEIGHT);
 
     if (elapsed < 2500) {
-      drawTextCenter('POLYMARS', 0, Math.sin(elapsed / 100) * 2 - 4, 24, '#fff');
+      drawTextCenter('FinalBoss', 0, Math.sin(elapsed / 100) * 2 - 4, 24, '#fff');
     } else {
       const logo = images.logo;
       ctx.drawImage(logo, SCREEN_WIDTH / 2 - 234, SCREEN_HEIGHT / 2 - 94 - 30);

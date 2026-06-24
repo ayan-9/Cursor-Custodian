@@ -152,7 +152,7 @@ void gameLoop()
 		if (SDL_GetTicks() < 2500)
 		{
 			window.clear();
-			window.renderCenter(0, sin(SDL_GetTicks()/100) * 2 - 4, "POLYMARS", font24, white);
+			window.renderCenter(0, sin(SDL_GetTicks()/100) * 2 - 4, "FinalBoss", font24, white);
 			window.display();
 		}
 		else 
